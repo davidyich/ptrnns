@@ -4,24 +4,16 @@
 
 ## Platform
 
-web
+Web
 
-## Product Purpose
+## Product purpose
 
-Generate editable vector patterns matching the supplied collage: shifted ribbons, tapered bands, zigzags, diamonds, curved grids, rounded Voronoi cells, and polygon contours. Expose meaningful parameters and many reproducible variations. Export actual SVG geometry at arbitrary output dimensions.
+Create individual vector patterns from ribbons, grids, polygons and noise fields. A seed and a set of parameters reproduce each pattern.
 
-## Capabilities and Constraints
+## Editing and export
 
-The user requested a fully functional, scalable generator informed by open-source mathematical generators. All processing happens in the browser. A shared pure geometry engine powers previews and export. Saved work is local; a portable JSON recipe and shareable URL reproduce the artwork.
+The editor generates previews and exports in the browser. Users can save a pattern locally, download its JSON recipe or share a link to reopen it. Still patterns export as SVG. Animations export as SVG, MP4, WebM, dotLottie or Lottie JSON.
 
-## Brand Commitments
+## Implementation
 
-The supplied Marathon/Monolith terminal references and grey/magenta inventory controls establish the visual authority: severe rectangular controls, dark surfaces, off-white monospace text, orange active states, crosshair details. The pattern artwork retains the reference collage's vivid two-color combinations.
-
-## Implementation Decisions
-
-TypeScript and Vite, with native HTML controls and d3-delaunay for robust Voronoi geometry. These are implementation choices, not user-specified framework requirements. A single-user browser editor is inferred from the brief. The user explicitly chose individual compositions only; seamless repeat is out of scope.
-
-## Evidence on Hand
-
-The supplied pattern collage and four UI references. No incumbent application exists; the original repository contained README.md and assets/icon.svg only. Analysis and source links live in docs/RESEARCH.md.
+TypeScript and Vite power the editor. Preview and export share a geometry engine. Voronoi patterns use d3-delaunay.

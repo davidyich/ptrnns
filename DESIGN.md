@@ -1,6 +1,6 @@
 ---
 name: PTRNNS
-description: Vector pattern editor with a high-contrast terminal interface.
+description: Layout and controls for the vector pattern editor.
 colors:
   bg: "#000000"
   text: "#b6b2ab"
@@ -45,10 +45,6 @@ components:
     textColor: "{colors.bg}"
     typography: "{typography.body}"
 ---
-
-## Overview
-
-The editor draws on the Monolith terminal references with strong typography, flat rectangular fills, and compact controls. The composition occupies the center of the workspace.
 
 ## Colors
 
