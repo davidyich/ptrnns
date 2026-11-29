@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.npm-cache/
+.impeccable/review/
+test-results/
+*.log
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx

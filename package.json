@@ -1,0 +1,32 @@
+{
+  "name": "ptrnns",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build --base=./ && node scripts/licenses.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "test:browser": "node tests/browser.mjs",
+    "test:performance": "node tests/performance.mjs",
+    "test:workspace": "node tests/workspace.mjs",
+    "test:raster": "node tests/raster.mjs"
+  },
+  "dependencies": {
+    "d3-delaunay": "^6.0.6",
+    "fflate": "^0.8.3",
+    "h264-mp4-encoder": "^1.0.12",
+    "medeo-font": "^1.1.0",
+    "mediabunny": "^1.66.5",
+    "svgpath": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/d3-delaunay": "^6.0.4",
+    "@types/node": "^26.6.11",
+    "lottie-web": "^5.13.0",
+    "playwright": "^1.65.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "title": "Design System: PTRNNS",
+  "extensions": {
+    "colorMeta": {
+      "bg": { "role": "neutral", "displayName": "Black surface" },
+      "text": { "role": "neutral", "displayName": "Muted text" },
+      "control": { "role": "neutral", "displayName": "White control surface" },
+      "surface": { "role": "neutral", "displayName": "Feedback surface" },
+      "accent": { "role": "primary", "displayName": "Action orange" }
+    },
+    "breakpoints": [
+      { "name": "compact-dimension-labels", "value": "(max-width: 1260px)" },
+      { "name": "horizontal-library", "value": "(max-width: 960px)" },
+      { "name": "stacked-mobile", "value": "(max-width: 680px)" },
+      { "name": "stacked-format", "value": "(max-width: 370px)" }
+    ]
+  }
+}
